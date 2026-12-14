@@ -1,0 +1,19 @@
+field,source,meaning
+made,target,1 if the field goal was good
+kick_distance,nflverse,Kick distance in yards
+indoor,derived from roof,1 for dome or closed roof
+temp_f,temp / weather text,Game-level temperature (°F); 70 indoors
+cold_deg,derived,Degrees below 50°F (0 when warmer or indoors)
+wind_mph,wind / weather text,Game-level wind speed (mph); 0 indoors
+wind_x_long,derived,"Wind speed on kicks of 45+ yards, 0 otherwise"
+"rain, snow",weather text,Precipitation reported in the game conditions
+grass,surface,1 for natural grass
+denver,stadium_id,1 at Denver (altitude)
+pressure,"qtr, clock, score","4th quarter, last 2 minutes, tied or down by 3"
+postseason,season_type,1 for playoff games
+kicker_form,derived from past kicks,"Kicker's makes above distance-only expectation before this kick, shrunk"
+orchard_park,stadium_id,1 for BUF00 (old or new Highmark Stadium)
+new_highmark,stadium_id + season,1 for Orchard Park kicks from 2026 on
+cold_stadium,derived,1 for outdoor stadiums with median Dec/Jan temp at or below 40°F
+kick_time_utc,time_of_day,UTC timestamp of the kick (2003 on)
+weather_imputed,derived,1 if outdoor weather was missing and filled from the stadium/month median
