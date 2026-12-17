@@ -7,11 +7,11 @@
 
 ## Key results
 
-Based on 28,587 NFL field goal attempts (1999 - December 2026), trained on 1999-2020 and tested on 2021-2025.
+Based on 28,587 NFL field goal attempts (1999 through December 7, 2026), trained on 1999-2020 and tested on 2021-2025.
 
 | Question | Answer |
 | --- | --- |
-| Do cold, wind, and surface lower the odds? | **Yes.** About 28% lower odds in a 15 mph wind, 23% lower at 30°F, 26% lower in rain, and 19% lower on grass than on turf. |
+| Do cold, wind, and surface lower the odds? | **Yes.** A 15 mph wind means about 28% lower odds on kicks under 45 yards (about 19% on longer ones - no evidence wind is harder on long kicks). Also 23% lower at 30°F, 26% lower in rain, and 19% lower on grass than on turf. |
 | Does a weather-aware model predict better? | **Barely.** It beats a distance-only model, but nearly all of that comes from knowing kickers improve every year. |
 | Is Orchard Park tougher than other cold stadiums? | **Not measurably.** Odds ratio 0.95 (95% CI 0.75-1.20) - mid-pack among 12 cold, outdoor stadiums. |
 | Did the new Highmark Stadium's wind-proofing work? | **Too early to tell.** 21-for-25 (84%) vs. 82% expected at the old stadium, with one windy game. |
@@ -37,7 +37,7 @@ pip install -r requirements.txt
 jupyter notebook fg_weather_orchard_park.ipynb   # Run All
 ```
 
-The first run downloads the nflverse play-by-play files (about 650 MB, cached down to about 5 MB) and the NOAA hourly weather for the cold, outdoor stadiums. Later runs read the cache and finish in under a minute. Settings at the top of the notebook switch the test seasons, the treatment of blocked kicks, and the hourly weather on or off.
+The first run downloads the nflverse play-by-play files (about 650 MB, cached down to about 5 MB) and the NOAA hourly weather for the cold, outdoor stadiums. Later runs read the cache and finish in under a minute. The data is frozen at games through December 7, 2026 (`DATA_CUTOFF`), so reruns give the same results as the season goes on. Settings at the top of the notebook switch the test seasons, the treatment of blocked kicks, and the hourly weather on or off.
 
 ## Repo contents
 

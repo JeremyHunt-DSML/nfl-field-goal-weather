@@ -17,3 +17,4 @@ new_highmark,stadium_id + season,1 for Orchard Park kicks from 2026 on
 cold_stadium,derived,1 for outdoor stadiums with median Dec/Jan temp at or below 40°F
 kick_time_utc,time_of_day,UTC timestamp of the kick (2003 on)
 weather_imputed,derived,1 if outdoor weather was missing and filled from the stadium/month median
+possible_duplicate,derived,1 for the later copy of a kick that repeats an earlier play description in the same game
