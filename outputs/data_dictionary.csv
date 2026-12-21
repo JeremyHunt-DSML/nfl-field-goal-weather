@@ -9,7 +9,7 @@ wind_x_long,derived,"Wind speed on kicks of 45+ yards, 0 otherwise"
 "rain, snow",weather text,Precipitation reported in the game conditions
 grass,surface,1 for natural grass
 denver,stadium_id,1 at Denver (altitude)
-pressure,"qtr, clock, score","4th quarter, last 2 minutes, tied or down by 3"
+pressure,"qtr, clock, score","last 2 minutes of the 4th quarter or overtime, tied or down by 3"
 postseason,season_type,1 for playoff games
 kicker_form,derived from past kicks,"Kicker's makes above distance-only expectation before this kick, shrunk"
 orchard_park,stadium_id,1 for BUF00 (old or new Highmark Stadium)

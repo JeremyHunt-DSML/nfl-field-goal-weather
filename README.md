@@ -16,6 +16,18 @@ Based on 28,587 NFL field goal attempts (1999 through December 7, 2026), trained
 | Is Orchard Park tougher than other cold stadiums? | **Not measurably.** Odds ratio 0.95 (95% CI 0.75-1.20) - mid-pack among 12 cold, outdoor stadiums. |
 | Did the new Highmark Stadium's wind-proofing work? | **Too early to tell.** 21-for-25 (84%) vs. 82% expected at the old stadium, with one windy game. |
 
+## Try it yourself: KickLab
+
+[![KickLab field goal simulator](figures/kicklab_simulator.png)](https://jeremyhunt-dsml.github.io/nfl-field-goal-weather/demo/KickLab.html)
+
+**[Open KickLab in your browser](https://jeremyhunt-dsml.github.io/nfl-field-goal-weather/demo/KickLab.html)**, or download [`demo/KickLab.html`](demo/KickLab.html) and double-click it (no installs, no login, no internet needed).
+
+KickLab puts our four models side by side on one sideline-friendly dashboard. Pick a scenario, drag the sliders for distance, temperature, and wind, and watch every make probability move at once. Try this: pick the Orchard Park scenario (a 48-yarder at 30°F), then slide the wind from 15 mph down to zero. The weather-aware model climbs about 4 points, the distance-only models don't budge, and XGBoost jumps like a Bills fan who just spotted a folding table. And if you dream up a kick the data never saw (say, a 61-yarder in a 27 mph snowstorm), KickLab will tell you how many 1999-2020 kicks looked anything like it. (The warning cutoffs are rules of thumb for spotting thin data, not statistically validated confidence levels.)
+
+The notebook is still the source of record. KickLab refits the same models on the same 1999-2020 training kicks (the three logistic models match the notebook's test scores to four decimals, and the XGBoost refit lands within 0.0003 on the full test set), so its numbers are estimates for hypothetical kicks - not new findings.
+
+*Simulator built with an assist from ChatGPT.*
+
 ## Data
 
 - **Field goals:** [nflverse](https://github.com/nflverse/nflverse-data) play-by-play data, 1999-2026
@@ -47,3 +59,8 @@ The first run downloads the nflverse play-by-play files (about 650 MB, cached do
 | `figures/` | Charts produced by the notebook |
 | `outputs/` | Model scores, stadium results, and the data dictionary |
 | `requirements.txt` | Python packages |
+| `demo/KickLab.html` | Interactive field goal simulator (a single file that runs offline) |
+
+## Image credits
+
+The KickLab stadium background was AI-generated using ChatGPT (OpenAI) specifically for this project. It does not depict an actual NFL stadium.
