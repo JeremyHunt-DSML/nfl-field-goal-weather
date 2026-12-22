@@ -1,7 +1,7 @@
 # Ice, Wind, and Wide Right
 ### Does Orchard Park weather really rattle NFL kickers?
 
-**Weather costs kickers real odds - but once you account for distance, the kicker, and the fact that kickers keep getting better, Orchard Park is no tougher than any other cold-weather stadium.**
+**Weather costs kickers real odds - but once you account for distance, the kicker, and the fact that kickers keep getting better, we found no clear sign that Orchard Park is any tougher than other cold-weather stadiums.**
 
 ![Make rate by distance, indoor vs. cold outdoor stadiums](figures/fig1_make_rate_by_distance.png)
 
